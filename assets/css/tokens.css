@@ -1,0 +1,191 @@
+/* LeaderSource — generated from tokens.json */
+:root, [data-theme="light"] {
+  --Blanco: #ffffff; /* Background-color. Fondo de página, tarjetas, formularios y franjas de pestañas. */
+  --Gris: #666677; /* Como color para descripciones: párrafos (p) y texto secundario. 5,6:1 sobre Blanco y 5,0:1 sobre humo. */
+  --Negro: #333333; /* Para títulos y texto base del body; también fondo de topic-tag por defecto. */
+  --tinta: #222222; /* Títulos h1–h5, barra de navegación, secciones oscuras (eventos, enlaces, historias), botones de suscripción. Sobre tinta el texto va en humo (14:1) o azul-ls (5,6:1). */
+  --humo: #f1f1f1; /* Fondo de secciones alternas, pie de página, hover de dropdowns y texto claro sobre tinta. */
+  --gris-claro: #d6d6d6; /* Bordes de filtros, separadores de menús desplegables y borde superior de tarjetas de video. */
+  --borde-control: #c1c1c1; /* Borde de botones de donación, pestañas tipo tab-1 y campos de formulario grandes. */
+  --borde-input: #cccccc; /* Borde de inputs y selects estándar (.w-input). */
+  --placeholder: #a3a3a3; /* Texto de placeholder en campos. Solo 2,5:1 sobre Blanco: no usar para texto que se deba leer (contraste insuficiente, heredado de la fuente). */
+  --azul-ls: #5798ff; /* Color de marca y acción: botones primarios, pestaña activa, enlaces sobre fondo oscuro, item-tag, stat-wrapper. Blanco sobre azul-ls da 2,9:1: falla AA para texto normal; úsalo con texto en negrita ≥ 18,7px o pasa a azul-pizarra para texto pequeño. */
+  --azul-ls-suave: rgba(87, 152, 255, 0.18); /* Fondo de tarjeta de video destacada, hover del botón Play y fondo de páginas de donación individual. */
+  --azul-pizarra: #32356a; /* Enlaces sobre Blanco, botón de búsqueda, botón seleccionado, círculos de iconos y hover de button-3. 11,3:1 con Blanco: el par seguro para texto pequeño. */
+  --azul-enlace: #1434a4; /* Enlaces subrayados en texto corrido (.link-styling). 10,2:1 sobre Blanco. */
+  --azul-webflow: #3898ec; /* Botón base (.w-button), foco de inputs y botones de descarga de recursos. */
+  --celeste: #5ec0ee; /* Acento secundario de la paleta de recursos; uso decorativo. */
+  --verde-lima: #9fd06c; /* Categoría «Grow Life» (crecer en la vida): borde de tarjeta, pestaña, tag. Blanco sobre verde-lima da 1,8:1: falla; en tags pon el texto en tinta. */
+  --verde-azulado: #84cdb4; /* Categoría «Build Churches» y barra de suscripción. Blanco sobre verde-azulado da 1,9:1: falla; en tags pon el texto en tinta. */
+  --verde-bosque: #376266; /* Tag de filtro tipo 3. Blanco encima: 6,8:1. */
+  --dorado: #f7b801; /* Eventos de socios (partner): tag y fecha. Usa texto tinta encima (9:1); Blanco solo da 1,8:1. */
+  --naranja: #f18701; /* Tag de filtro tipo 5. Blanco encima solo 2,6:1: texto en tinta. */
+  --naranja-rojo: #f35b04; /* Acento cálido de la paleta; uso decorativo o texto grande. */
+  --morado: #72315a; /* Tag de filtro tipo 8. Blanco encima: 9,1:1. */
+  --rojo-error: #ea384c; /* Mensajes de error en carga de archivos y formularios. 4,1:1 sobre Blanco: válido solo en negrita o ≥ 18,7px. */
+  --fondo-error: #ffdede; /* Caja de error de formulario (.w-form-fail). */
+  --fondo-migas: #fcf9f9; /* Barra de migas de pan (breadcrumbs). */
+  --sombra-suave: 4px 4px 6px 0 rgba(0, 0, 0, 0.06); /* Tarjetas de pregunta y testimonio. */
+  --sombra-elevada: 2px 2px 6px 0 rgba(0, 0, 0, 0.1); /* Tarjetas de impacto, eventos, historias y recursos. */
+  --sombra-recurso: 0 2px 7px rgba(0, 0, 0, 0.18); /* Tarjetas de la cuadrícula de recursos (mw_resource-grid-card). */
+  --sombra-menu: 0 2px 5px rgba(0, 0, 0, 0.2); /* Menús desplegables y listas de filtros. */
+}
+:root {
+  --espacio-5: 5px; /* Separación entre tags y dentro de etiquetas. */
+  --espacio-10: 10px; /* Margen inferior de párrafos y relleno de tarjetas (padding 10px + background-clip). */
+  --espacio-15: 15px; /* Separación de campos de formulario y de títulos h2. */
+  --espacio-20: 20px; /* Relleno de bloques de texto en tarjetas; lateral de secciones en tablet y móvil. */
+  --espacio-25: 25px; /* Relleno de tarjetas de recurso. */
+  --espacio-40: 40px; /* Separación entre secciones. */
+  --espacio-50: 50px; /* Relleno lateral de .page-section y de tarjetas grandes. */
+  --espacio-80: 80px; /* Altura de la barra de navegación y aire vertical de secciones. */
+  --radio-4: 4px; /* Botones (btn-donate, btn-sign-up), búsqueda, campos de donación. */
+  --radio-8: 8px; /* Botones de importe, pestañas tab-1, button-3, campos agrupados. */
+  --radio-10: 10px; /* Campo de búsqueda grande, modal de filtros, selects. */
+  --radio-20: 20px; /* Tarjetas de testimonio. */
+  --radio-pildora: 25px; /* Chips de búsqueda (.search-result-tag). */
+  --radio-circulo: 50%; /* Imágenes de héroe, puntos del slider, círculos de estadísticas e iconos. */
+  --radio-esquina-evento: 190px; /* Esquina inferior izquierda de tarjetas de evento (110–120px en promos). */
+  --bp-tablet: 991px; /* Tablet: contenedores 728px, menú colapsado. */
+  --bp-movil: 767px; /* Móvil horizontal: columnas apiladas. */
+  --bp-pequeno: 479px; /* Móvil vertical: todo a una columna. */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  --font-lato: Lato, sans-serif;
+  --font-base: Arial, sans-serif;
+  --text-display: 700 80px/70px var(--font-sans); /* Visión y misión (.vision-hero h2). Solo en héroes. */
+  --text-hero: 700 45px/54px var(--font-sans); /* Título de héroe (.text.hero h1); 50/50 en tablet. */
+  --text-h1: 700 32px/40px var(--font-sans); /* Título de página en tinta; 28/32 bajo 991px. */
+  --text-h2: 700 26px/28px var(--font-sans); /* Título de sección en tinta. */
+  --text-h3: 700 22px/30px var(--font-sans); /* Subsección y títulos de tarjeta grande. */
+  --text-h4: 700 17px/23px var(--font-sans); /* Encabezado de bloque. */
+  --text-h5: 700 15px/21px var(--font-sans); /* Título de tarjeta pequeña. */
+  --text-h6: 700 12px/18px var(--font-sans); /* Rótulo menor. */
+  --text-cuerpo: 400 15px/21px var(--font-sans); /* Párrafos y listas, color Gris. */
+  --text-cuerpo-historia: 400 16px/26px var(--font-sans); /* Texto largo de historias y artículos (.story-text), en negro puro. */
+  --text-cita: 400 18px/22px var(--font-sans); /* Blockquote, con borde izquierdo de 5px. */
+  --text-enlace-pequeno: 400 13px/19px var(--font-sans); /* Enlaces de navegación lateral y «Leer más», en azul-ls. */
+  --text-nota: 400 12px/16px var(--font-sans); /* Metadatos de recurso, avisos de formulario. */
+  --text-nav: 400 12px/18px var(--font-sans); /* Enlaces de la barra superior, en Blanco sobre tinta. */
+  --text-boton: 700 12px/18px var(--font-sans); /* Texto de botones, en MAYÚSCULAS. */
+  --text-etiqueta: 400 9px/13px var(--font-sans); /* Tags de tema, fecha y categoría, en MAYÚSCULAS sobre un bloque de color. */
+  --text-menu-movil: 700 30px/30px var(--font-lato); /* Enlaces del menú de pantalla completa (.sitenav-link). */
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 80px;
+  line-height: 70px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.hero {
+  font-family: var(--font-sans);
+  font-size: 45px;
+  line-height: 54px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h1 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h2 {
+  font-family: var(--font-sans);
+  font-size: 26px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h3 {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h4 {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 23px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h5 {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 21px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h6 {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.cuerpo {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 21px;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+}
+.cuerpo-historia {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.cita {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.enlace-pequeno {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.nota {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.nav {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+.boton {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.etiqueta {
+  font-family: var(--font-sans);
+  font-size: 9px;
+  line-height: 13px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+.menu-movil {
+  font-family: var(--font-lato);
+  font-size: 30px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+}

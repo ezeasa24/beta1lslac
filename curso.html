@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeaderSource | Microcurso</title>
+<meta name="description" content="Microcurso con carrusel de 4 videos y 5 preguntas formativas.">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/bundle.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="ls-body">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="LeaderSource, ir al inicio"><span class="logo"><span class="ld"><i></i><i></i><i></i></span><b>Leader</b>Source</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav aria-label="Principal"><ul class="menu" id="menu"><li><a href="index.html">Inicio</a></li><li><a href="identidad.html">Identidad</a></li><li><a href="recursos.html" aria-current="page">Recursos</a></li><li><a href="equipo.html">Equipo</a></li><li><a href="contacto.html">Contacto</a></li><li class="menu-cta"><a class="cta" href="recursos.html">Empezar</a></li></ul></nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="hero-band page-hero curso-hero" aria-labelledby="c-titulo"><div class="strips" aria-hidden="true"><i style="width:36%;background:#32356a"></i><i style="width:24%;background:#5798ff"></i><i style="width:20%;background:#84cdb4"></i><i style="width:12%;background:#9fd06c"></i><i style="width:8%;background:#f7b801"></i></div>
+  <div class="hero-in"><div><span class="eyebrow" id="c-num" style="color:var(--azul-ls)">Microcurso</span><h1 id="c-titulo">Cargando…</h1><p id="c-intro"></p></div></div>
+</section>
+<div class="crumbs"><div class="wrap"><a href="recursos.html">Recursos</a> › <a href="recursos.html#micro">Microlearning</a> › Curso</div></div>
+<section class="band" id="carrusel" aria-label="Carrusel de videos" tabindex="-1"><div class="wrap">
+  <div class="sec-head" style="margin-bottom:24px"><span class="eyebrow">Paso 1</span><h2 class="h-sec">Mira los 4 videos</h2></div>
+  <div class="carousel">
+    <div class="car-stage"><div class="stage" id="stage"></div>
+      <button class="arrow" id="prev" aria-label="Video anterior">‹</button><button class="arrow" id="next" aria-label="Video siguiente">›</button></div>
+    <div class="car-bar"><div class="dots" id="dots"></div><span id="counter" aria-live="polite"></span></div>
+    <div class="info" id="info" aria-live="polite"></div>
+  </div>
+</div></section>
+<section class="band band--humo" id="quiz"><div class="wrap">
+  <div class="sec-head" style="text-align:center"><span class="eyebrow">Paso 2</span><h2 class="h-sec">Pon a prueba lo aprendido</h2><p class="lead" style="margin:0 auto">5 preguntas rápidas. Verás la respuesta correcta y una breve explicación después de cada una.</p></div>
+  <div class="quiz" id="quiz-box"></div>
+</div></section>
+<section class="band" style="padding:40px 0"><div class="wrap"><div class="pager" id="pager"></div></div></section>
+<script src="assets/js/cursos-data.js"></script>
+<script src="assets/js/curso.js"></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand dark" href="index.html" aria-label="LeaderSource, inicio"><span class="logo"><span class="ld"><i></i><i></i><i></i></span><b>Leader</b>Source</span></a>
+        <p style="margin-top:14px;max-width:320px">Formación clara, accesible y gratuita para quienes aprenden y sirven, en cualquier lugar y a su propio ritmo.</p></div>
+      <div><h4>Conócenos</h4><ul><li><a href="identidad.html">Identidad</a></li><li><a href="equipo.html">Equipo</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Recursos</h4><ul><li><a href="recursos.html#micro">Microcursos</a></li><li><a href="recursos.html#pdf">PDF descargables</a></li><li><a href="recursos.html#word">Plantillas de Word</a></li></ul></div>
+      <div><h4>Escríbenos</h4><p>contacto@tuinstitucion.org<br>+00 000 000 0000<br>Lunes a viernes, 9:00 – 17:00</p></div>
+    </div>
+    <div class="copy">© 2026 LeaderSource. Todos los derechos reservados.</div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

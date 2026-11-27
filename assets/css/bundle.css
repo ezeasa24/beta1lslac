@@ -1,0 +1,51 @@
+/* LeaderSource — componentes HTML/CSS, valores tomados de la hoja original */
+.ls-body { font-family: var(--font-sans); color: var(--Negro); letter-spacing: 0.1px; }
+
+/* Boton */
+.ls-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 0; cursor: pointer; text-decoration: none;
+  font-family: var(--font-sans); font-size: 12px; line-height: 18px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase;
+  padding: 9px 30px; border-radius: var(--radio-4); background: var(--azul-pizarra); color: var(--Blanco); }
+.ls-btn--marca { background: var(--azul-ls); font-size: 14px; }
+.ls-btn--oscuro { background: var(--tinta); text-transform: none; padding: 9px 18px 9px 22px; font-weight: 400; }
+.ls-btn--contorno { background: transparent; color: var(--Negro); border: 1px solid var(--borde-control); }
+.ls-btn--contorno.is-sel { background: var(--azul-pizarra); border-color: var(--azul-pizarra); color: var(--Blanco); }
+.ls-btn:focus-visible { outline: 2px solid var(--azul-webflow); outline-offset: 2px; }
+
+/* Etiqueta */
+.ls-tag { display: inline-block; padding: 5px 10px; font-family: var(--font-sans); font-size: 9px; line-height: 13px; letter-spacing: 0.5px;
+  text-transform: uppercase; background: var(--azul-pizarra); color: var(--Blanco); }
+.ls-tag--vida { background: var(--verde-lima); color: var(--tinta); }
+.ls-tag--iglesias { background: var(--verde-azulado); color: var(--tinta); }
+.ls-tag--socio { background: var(--dorado); color: var(--tinta); }
+.ls-tag--bosque { background: var(--verde-bosque); }
+.ls-tag--morado { background: var(--morado); }
+.ls-chip { display: inline-block; padding: 7px 15px; border-radius: var(--radio-pildora); background: #dddddd; color: var(--Negro); font-size: 14px; }
+.ls-chip.is-activo { background: var(--Negro); color: #dddddd; }
+
+/* TarjetaRecurso */
+.ls-card { position: relative; width: 280px; background: var(--Blanco); box-shadow: var(--sombra-recurso); font-family: var(--font-sans); }
+.ls-card__img { aspect-ratio: 16/9; background: var(--tinta); }
+.ls-card__img--vida { background: var(--verde-lima); }
+.ls-card__txt { padding: 1.3em 1.3em 2em; }
+.ls-card__titulo { margin: 0 0 0.5em; font-size: 1.2em; line-height: 1.2em; font-weight: 700; color: var(--tinta); }
+.ls-card__autor { margin: 0 0 4px; font-size: 12px; font-weight: 500; color: #000; }
+.ls-card__meta { margin: 0; font-size: 12px; line-height: 16px; color: var(--Gris); }
+.ls-card--borde { border-top: 3px solid var(--gris-claro); }
+.ls-card--borde:hover { border-top-color: var(--azul-ls); }
+
+/* Pestanas */
+.ls-tabs { display: flex; gap: 60px; background: var(--Blanco); font-family: var(--font-sans); font-weight: 700; font-size: 14px; }
+.ls-tab { padding: 8px 10px 2px; border-top: 3px solid transparent; color: var(--Gris); text-decoration: none; cursor: pointer; }
+.ls-tab.is-actual { border-top-color: var(--azul-ls); color: var(--azul-pizarra); }
+.ls-tab--vida.is-actual { border-top-color: var(--verde-lima); }
+.ls-tab--iglesias.is-actual { border-top-color: var(--verde-azulado); }
+
+/* CampoTexto */
+.ls-campo { display: flex; flex-direction: column; gap: 5px; font-family: var(--font-sans); max-width: 320px; }
+.ls-campo label { font-size: 13px; font-weight: 700; color: var(--Negro); }
+.ls-input { height: 38px; padding: 8px 12px; font: inherit; font-size: 14px; color: var(--Negro); background: var(--Blanco);
+  border: 1px solid var(--borde-input); border-radius: var(--radio-4); }
+.ls-input::placeholder { color: var(--placeholder); }
+.ls-input:focus { border-color: var(--azul-webflow); outline: 0; box-shadow: 0 0 0 2px rgba(56, 152, 236, 0.3); }
+.ls-campo__ayuda { font-size: 12px; color: var(--Gris); }
+.ls-campo__error { padding: 10px; background: var(--fondo-error); color: var(--tinta); font-size: 13px; }
